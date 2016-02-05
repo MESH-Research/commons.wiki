@@ -12,6 +12,6 @@ User Comments: (copy and paste any comments from user if fitting)
 
 Story: I am a member in two different groups. After leaving them, I get a confirmation saying I've successfully left but when I log back in they still appear under "my groups". 
 
-To Replicate: (not relevant for this one)
+To Replicate: n/a
 
 User's comments: James Hatch tried to leave two different groups, LLC Late 18th Century English and LLC English Romantic. He received a message saying he had successfully left the group. The next time he visited the Commons, he was back in the group. I asked him to replicate on both groups today: he got the message saying he had successfully left and, once again, he logged out and logged back in again, and lo! He was back in both groups.
