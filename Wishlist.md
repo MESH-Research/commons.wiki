@@ -8,6 +8,8 @@ No idea too big or small!
 - Provide clearer instructions for site customization at the moment of creation (cbox-mla#253).
 - Provide a mechanism for favoriting blog posts or other items outside of the core Commons.
 - (Optionally?) Auto-import Twitter feed.
+- User suggestions based on shared Commons groups.
+
 
 ### Design and layout
 
