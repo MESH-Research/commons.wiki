@@ -7,7 +7,7 @@ No idea too big or small!
 - Reply by e-mail for forum post activity items, deposits, and other items (cbox-mla#229). (Needs to wait for HumCORE auto-topic creation.)
 - Provide clearer instructions for site customization at the moment of creation (cbox-mla#253).
 - Provide a mechanism for favoriting blog posts or other items outside of the core Commons.
-
+- (Optionally?) Auto-import Twitter feed.
 
 ### Design and layout
 
