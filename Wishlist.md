@@ -2,6 +2,18 @@
 
 No idea too big or small!
 
+### User experience
+
+- Reply by e-mail for forum post activity items, deposits, and other items (cbox-mla#229). (Needs to wait for HumCORE auto-topic creation.)
+- Provide clearer instructions for site customization at the moment of creation (cbox-mla#253).
+- Provide a mechanism for favoriting blog posts or other items outside of the core Commons.
+
+
 ### Design and layout
 
 - new sidebar that sticks to the top on mobile and helps feature descriptions and photos
+
+
+### Under the hood
+
+- BuddyPress member count is sometimes inaccurate (but may be fixed upstream).
