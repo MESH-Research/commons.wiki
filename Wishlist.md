@@ -19,4 +19,5 @@ No idea too big or small!
 
 ### Under the hood
 
+- Investigate [ElasticPress](https://github.com/10up/ElasticPress) for network-wide and Commons search.
 - BuddyPress member count is sometimes inaccurate (but may be fixed upstream).
