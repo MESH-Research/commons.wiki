@@ -2,14 +2,19 @@
 
 No idea too big or small!
 
-### User experience
+### New features
 
-- Reply by e-mail for forum post activity items, deposits, and other items (cbox-mla#229). (Needs to wait for HumCORE auto-topic creation.)
-- Provide clearer instructions for site customization at the moment of creation (cbox-mla#253).
-- Provide a mechanism for favoriting blog posts or other items outside of the core Commons.
+- CFP / announcements plugin (https://github.com/mlaa/cbox-mla/issues/211)
 - (Optionally?) Auto-import Twitter feed.
 - User suggestions based on shared Commons groups.
 - Allow users to change their usernames.
+
+
+### User experience
+
+- Reply by e-mail for forum post activity items, deposits, and other items (https://github.com/mlaa/cbox-mla/issues/229). (Needs to wait for HumCORE auto-topic creation.)
+- Provide clearer instructions for site customization at the moment of creation (https://github.com/mlaa/cbox-mla/issues/253).
+- Provide a mechanism for favoriting blog posts or other items outside of the core Commons.
 
 
 ### Design and layout
