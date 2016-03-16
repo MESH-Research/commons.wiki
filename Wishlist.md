@@ -34,3 +34,4 @@ No idea too big or small!
 
 
 ### Plugin requests
+- Evaluate SEO plugins: [Smartcrawl](https://premium.wpmudev.org/project/smartcrawl-wordpress-seo/), which comes w/WPMUDEV, and [Yoast SEO](https://wordpress.org/plugins/wordpress-seo/)
