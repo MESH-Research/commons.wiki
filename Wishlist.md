@@ -15,6 +15,7 @@ No idea too big or small!
 - Reply by e-mail for forum post activity items, deposits, and other items (https://github.com/mlaa/cbox-mla/issues/229). (Needs to wait for HumCORE auto-topic creation.)
 - Provide clearer instructions for site customization at the moment of creation (https://github.com/mlaa/cbox-mla/issues/253).
 - Provide a mechanism for favoriting blog posts or other items outside of the core Commons.
+- Add stepped progress indicator to multi-step flows (https://github.com/mlaa/cbox-mla/issues/194).
 
 
 ### Design and layout
