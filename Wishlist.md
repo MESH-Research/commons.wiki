@@ -16,6 +16,7 @@ No idea too big or small!
 - Provide clearer instructions for site customization at the moment of creation (https://github.com/mlaa/cbox-mla/issues/253).
 - Provide a mechanism for favoriting blog posts or other items outside of the core Commons.
 - Add stepped progress indicator to multi-step flows (https://github.com/mlaa/cbox-mla/issues/194).
+- Mark all notifications as read (https://github.com/mlaa/cbox-mla/issues/41).
 
 
 ### Design and layout
