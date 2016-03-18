@@ -17,6 +17,7 @@ No idea too big or small!
 - Provide a mechanism for favoriting blog posts or other items outside of the core Commons.
 - Add stepped progress indicator to multi-step flows (https://github.com/mlaa/cbox-mla/issues/194).
 - Mark all notifications as read (https://github.com/mlaa/cbox-mla/issues/41).
+- Make breadcrumbs so that navigation and location in site is clearer? (https://github.com/mlaa/cbox-mla/issues/222)
 
 
 ### Design and layout
