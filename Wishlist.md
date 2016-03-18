@@ -38,4 +38,4 @@ No idea too big or small!
 
 ### Email Defaults
 
--Rethink what the default email options should be for new groups.
+- Rethink what the default email options should be for new groups.
