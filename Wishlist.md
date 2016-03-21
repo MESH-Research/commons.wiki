@@ -8,6 +8,7 @@ No idea too big or small!
 - (Optionally?) Auto-import Twitter feed.
 - User suggestions based on shared Commons groups.
 - Allow users to change their usernames.
+- Messages / notifications / e-mails centralization into easier to understand space? Use BP notifications widget? (https://github.com/mlaa/cbox-mla/issues/268)
 
 
 ### User experience
