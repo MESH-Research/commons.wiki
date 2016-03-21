@@ -4,7 +4,7 @@ No idea too big or small!
 
 ### New features
 
-- CFP / announcements plugin (https://github.com/mlaa/cbox-mla/issues/211)
+- CFP / events / announcements plugin (https://github.com/mlaa/cbox-mla/issues/211 and https://github.com/mlaa/cbox-mla/issues/251)
 - (Optionally?) Auto-import Twitter feed.
 - User suggestions based on shared Commons groups.
 - Allow users to change their usernames.
