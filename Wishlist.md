@@ -11,6 +11,7 @@ No idea too big or small!
 - Messages / notifications / e-mails centralization into easier to understand space? Use BP notifications widget? (https://github.com/mlaa/cbox-mla/issues/268)
 - Profile completometer (https://github.com/mlaa/cbox-mla/issues/279)
 - Onboarding completometer (https://github.com/mlaa/cbox-mla/issues/288)
+- Better files solution
 
 
 ### User experience
