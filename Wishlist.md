@@ -25,6 +25,7 @@ No idea too big or small!
 - Mark all notifications as read (https://github.com/mlaa/cbox-mla/issues/41).
 - Make breadcrumbs so that navigation and location in site is clearer? (https://github.com/mlaa/cbox-mla/issues/222)
 - Revamp group and site creation flow for radical simplicity (https://github.com/mlaa/cbox-mla/issues/220, https://github.com/mlaa/cbox-mla/issues/287)
+- Autoexpand MLA title and institutional abbreviations.
 
 
 ### Design and layout
