@@ -14,6 +14,7 @@ No idea too big or small!
 - Onboarding completometer (https://github.com/mlaa/cbox-mla/issues/288)
 - Better files solution
 - Group chat
+- When a user joins a group, offer a prompt to change their e-mail preferences (https://github.com/mlaa/cbox-auth/issues/22).
 
 
 ### User experience
