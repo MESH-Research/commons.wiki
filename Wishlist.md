@@ -5,6 +5,7 @@ No idea too big or small!
 ### New features
 
 - CFP / events / announcements plugin (https://github.com/mlaa/cbox-mla/issues/211 and https://github.com/mlaa/cbox-mla/issues/251)
+- Autosuggest groups based on interests and other profile fields? Mechanism is modal? e-mail? group tab? (https://github.com/mlaa/cbox-mla/issues/292)
 - (Optionally?) Auto-import Twitter feed.
 - User suggestions based on shared Commons groups.
 - Allow users to change their usernames.
